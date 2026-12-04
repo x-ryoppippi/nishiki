@@ -64,7 +64,11 @@
                 "js"
                 "json"
               ];
-              depends = [ "vp-check" ];
+              depends = [
+                "treefmt"
+                "gitleaks"
+                "vp-check"
+              ];
               check = "${vp} run test";
             };
           };
