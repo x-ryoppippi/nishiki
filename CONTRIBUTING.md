@@ -13,6 +13,8 @@ just bench   # what each example ships, with and without extract
 
 CI runs `just check test build`. Commits follow Conventional Commits.
 
+The dev shell also sets up the Git hooks as config-based hooks, which need Git 2.54 or later. Older Git skips them without a warning, so commit with the dev shell's Git or another Git 2.54+.
+
 ## Previews
 
 Every push to `main` and every pull request publishes a preview of `@nishikijs/react` to [pkg.pr.new](https://pkg.pr.new) through [`.github/workflows/preview.yml`](./.github/workflows/preview.yml). Its bot comments on the pull request with the install command; the package is packed with `pnpm pack`, so a preview has the same `publishConfig` and files as a release.
