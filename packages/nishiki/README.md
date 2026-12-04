@@ -14,22 +14,21 @@ nishiki is atomic CSS-in-JS for React 19, meant as the successor to styled-compo
 > [!WARNING]
 > nishiki is experimental. The API and the generated class names may change.
 
-## Major Sponsors
+## Sponsors
 
 <p align="center">
-    <a href="https://coderabbit.link/ryoppippi">
+    <a href="https://github.com/sponsors/ryoppippi">
         <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/x-ryoppippi/nishiki@main/docs/public/coderabbit-logo-dark.svg">
-            <img src="https://cdn.jsdelivr.net/gh/x-ryoppippi/nishiki@main/docs/public/coderabbit-logo.svg" alt="CodeRabbit" width="320">
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x-ryoppippi/.github/main/sponsors/sponsors.dark.svg">
+            <img src="https://raw.githubusercontent.com/x-ryoppippi/.github/main/sponsors/sponsors.svg" alt="Sponsors">
         </picture>
     </a>
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://blacksmith.sh">
-        <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/x-ryoppippi/nishiki@main/docs/public/blacksmith-logo-dark.svg">
-            <img src="https://cdn.jsdelivr.net/gh/x-ryoppippi/nishiki@main/docs/public/blacksmith-logo.svg" alt="CI powered by Blacksmith" width="320">
-        </picture>
-    </a>
+</p>
+
+<p align="center">
+    <a href="https://coderabbit.link/ryoppippi">CodeRabbit</a> ·
+    <a href="https://blacksmith.sh">Blacksmith</a> ·
+    <a href="https://github.com/sponsors/ryoppippi">Sponsor ryoppippi</a>
 </p>
 
 ## Install
@@ -100,14 +99,6 @@ Rollup, Rolldown, webpack, Rspack, Rsbuild, esbuild, Bun, Farm, unloader and Nex
 - [Migrating from styled-components](https://nishiki.ryoppippi.com/migrating-from-styled-components/) (and Emotion) and [from restyle](https://nishiki.ryoppippi.com/migrating-from-restyle/)
 
 The package also ships an [agent skill](https://agentskills.io) in `skills/nishiki`.
-
-## GitHub Sponsors
-
-<p align="center">
-    <a href="https://github.com/sponsors/ryoppippi">
-        <img src="https://sponsors.ryoppippi.com/sponsors.png" alt="Sponsors">
-    </a>
-</p>
 
 ## Licence
 
