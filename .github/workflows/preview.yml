@@ -25,6 +25,9 @@ jobs:
         with:
           persist-credentials: false
       - uses: x-ryoppippi/setup-nix@7f7ff26554cbbf09c1ce4f3369ca8fd2120a42d1
+        with:
+          extra-conf: |
+            accept-flake-config = true
       - run: nix develop --command just install
       - run: nix develop --command vp run --filter @nishikijs/react build
       # --pnpm packs with `pnpm pack`, which applies publishConfig as a real publish does.
