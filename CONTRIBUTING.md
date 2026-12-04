@@ -4,6 +4,8 @@
 
 The Nix dev shell (`nix develop`, or direnv with `.envrc`) provides Node.js, pnpm, Vite+ and `just`, and installs the dependencies.
 
+The dev shell also sets up the Git hooks as config-based hooks, which need Git 2.54 or later. Older Git skips them without a warning, so commit with the dev shell's Git or another Git 2.54+.
+
 ```sh
 just check   # format, lint and type-check
 just test    # unit and integration tests
