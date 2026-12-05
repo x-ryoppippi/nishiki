@@ -14,7 +14,7 @@ concurrency:
 jobs:
   publish:
     name: Publish a pkg.pr.new preview of @nishikijs/react
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: blacksmith-32vcpu-ubuntu-2404
     timeout-minutes: 20
     # pkg.pr.new authenticates through its GitHub App and this run's ID, so it needs no token; these are for setup-nix.
     permissions:
